@@ -1,0 +1,64 @@
+= IPy =
+
+IPy are a Python class and tools for handling of IPv4 and IPv6 addresses and networks. It is similar to [[Net::IP Perl module|http://search.cpan.org/dist/Net-IP/IP.pm]].
+
+The IP class allows a comfortable parsing and handling for most notations in use for IPv4 and IPv6 Addresses and Networks. It was greatly inspired bei RIPE's Perl module NET::IP's interface but doesn't share the Implementation. It doesn't share non-CIDR netmasks, so funky stuff lixe a netmask 0xffffff0f can't be done here.
+
+{{{
+>>> from IPy import IP
+>>> ip = IP('127.0.0.0/30')
+>>> for x in ip:
+...  print x
+...
+127.0.0.0
+127.0.0.1
+127.0.0.2
+127.0.0.3
+>>> ip2 = IP('0x7f000000/30')
+>>> ip == ip2
+1
+>>> ip.reverseNames()
+['0.0.0.127.in-addr.arpa.', '1.0.0.127.in-addr.arpa.',
+'2.0.0.127.in-addr.arpa.', '3.0.0.127.in-addr.arpa.']
+>>> ip.reverseName()
+'0-3.0.0.127.in-addr.arpa.'
+>>> ip.iptype()
+'PRIVATE'
+}}}
+
+Get full documentation in source code: [[README|http://github.com/haypo/python-ipy/blob/master/README]].
+
+== Download ==
+
+This Python module is under BSD license: see '''[[COPYING|http://github.com/haypo/python-ipy/blob/master/README]]''' file.
+
+ * [[Download last version on CheeseShop|http://cheeseshop.python.org/pypi/IPy]]
+ * '''[[Download IPy-0.71.tar.gz|http://cheeseshop.python.org/packages/source/I/IPy/IPy-0.71.tar.gz]]'''
+ * Linux users:
+   * Debian: [[IPy .deb package|http://packages.debian.org/python-ipy]]
+   * Mandriva: [[IPy .rpm package|http://sophie.zarb.org/test/srpm/cooker,/python-IPy]]
+   * Gentoo: [[IPy portage|http://www.gentoo-portage.com/dev-python/ipy]]
+   * Ubuntu: [[Edgy package|http://packages.ubuntu.com/edgy/python/python-ipy]], [[Feisty package|http://packages.ubuntu.com/feisty/python/python-ipy]]
+   * Fedora: yum install python-IPy
+
+== Source code ==
+
+For the development version of IPy, see [[the git repository|http://github.com/haypo/python-ipy]].
+
+== Contact ==
+
+IPy's maintainer is Victor Stinner, email: victor.stinner@haypocalc.com.
+
+== News ==
+
+ * 2010-10-01: Release of IPy 0.71
+ * 2009-10-29: Release of IPy 0.70
+ * 2009-08-19: Release of IPy 0.64
+ * 2009-06-23: Release of IPy 0.63
+ * 2008-07-15: Release of IPy 0.62
+
+== See also ==
+
+Similar libraries:
+ * [[iplib|http://erlug.linux.it/~da/soft/iplib/]]: distributed under GNU GPL license
+ * [[ipaddr-py|http://code.google.com/p/ipaddr-py/]]: Apache License 2.0
