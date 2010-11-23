@@ -32,8 +32,8 @@ Get full documentation in source code: [[README|http://github.com/haypo/python-i
 
 This Python module is under BSD license: see '''[[COPYING|http://github.com/haypo/python-ipy/blob/master/README]]''' file.
 
+ * **[[Download IPy-0.71.tar.gz|http://cheeseshop.python.org/packages/source/I/IPy/IPy-0.71.tar.gz]]**
  * [[Download last version on CheeseShop|http://cheeseshop.python.org/pypi/IPy]]
- * '''[[Download IPy-0.71.tar.gz|http://cheeseshop.python.org/packages/source/I/IPy/IPy-0.71.tar.gz]]'''
  * Linux users:
    * Debian: [[IPy .deb package|http://packages.debian.org/python-ipy]]
    * Mandriva: [[IPy .rpm package|http://sophie.zarb.org/test/srpm/cooker,/python-IPy]]
