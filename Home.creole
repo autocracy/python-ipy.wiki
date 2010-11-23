@@ -32,7 +32,7 @@ Get full documentation in source code: [[README|http://github.com/haypo/python-i
 
 This Python module is under BSD license: see '''[[COPYING|http://github.com/haypo/python-ipy/blob/master/README]]''' file.
 
- * **[[Download IPy-0.71.tar.gz|http://cheeseshop.python.org/packages/source/I/IPy/IPy-0.71.tar.gz]]**
+ * **[[Download IPy-0.72.tar.gz|http://cheeseshop.python.org/packages/source/I/IPy/IPy-0.72.tar.gz]]**
  * [[Download last version on CheeseShop|http://cheeseshop.python.org/pypi/IPy]]
  * Linux users:
    * Debian: [[IPy .deb package|http://packages.debian.org/python-ipy]]
@@ -51,6 +51,7 @@ IPy's maintainer is Victor Stinner, email: victor.stinner@haypocalc.com.
 
 == News ==
 
+ * 2010-11-23: Release of IPy 0.72
  * 2010-10-01: Release of IPy 0.71
  * 2009-10-29: Release of IPy 0.70
  * 2009-08-19: Release of IPy 0.64
