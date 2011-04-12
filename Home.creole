@@ -51,6 +51,7 @@ IPy's maintainer is Victor Stinner, email: victor.stinner@haypocalc.com.
 
 == News ==
 
+ * 2011-04-12: Release of IPy 0.75
  * 2011-02-16: Release of IPy 0.74
  * 2011-02-15: Release of IPy 0.73
  * 2010-11-23: Release of IPy 0.72
