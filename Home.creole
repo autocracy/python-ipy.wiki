@@ -30,7 +30,7 @@ Get full documentation in source code: [[README|http://github.com/haypo/python-i
 
 == Download ==
 
-This Python module is under BSD license: see '''[[COPYING|http://github.com/haypo/python-ipy/blob/master/README]]''' file.
+This Python module is under BSD license: see **[[COPYING|http://github.com/haypo/python-ipy/blob/master/README]]** file.
 
  * **[[Download IPy-0.76.tar.gz|http://cheeseshop.python.org/packages/source/I/IPy/IPy-0.76.tar.gz]]**
  * [[Download last version on CheeseShop|http://cheeseshop.python.org/pypi/IPy]]
