@@ -47,7 +47,7 @@ For the development version of IPy, see [[the git repository|http://github.com/h
 
 == Contact ==
 
-IPy's maintainer is Victor Stinner, email: victor.stinner@haypocalc.com.
+IPy's maintainer is Jeff Ferland.
 
 == News ==
 
